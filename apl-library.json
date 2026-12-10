@@ -3,7 +3,7 @@
  "package": "servediff",
  "version": "1.0.0",
  "title": "مكتبة servediff للغة APL",
- "description": "مكتبة servediff للغة APL. كلمات عربية للغة APL تلف حزمة servediff.",
+ "description": "فحص إعدادات خوادم النماذج وتشغيلها بأسماء عربية: الحزم والسجلّات.",
  "entry": "servediff_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
